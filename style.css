@@ -1,0 +1,47 @@
+
+body {
+    background-image: url("ysgb_light.png");
+    background-size: cover;
+    overflow: hidden;
+}
+
+#homepage {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+#gamename {
+    width: 100%;
+    text-align: center;
+    font-size: 7rem;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-decoration: underline;
+    color: #090D16;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.85);
+}
+
+#theme-mode {
+    position: fixed;
+    top: 1rem;
+    right: 1rem;
+    background-color: #F3F4F6;
+    color:#1F2937;
+    border: 1px solid #D1D5DB;
+}
+
+#startgame {
+    font-size: 5rem;
+    position: fixed;
+    bottom: 5rem;
+    left: 34rem;
+    background-color: #1E3A8A;
+    color: #FFFFFF;
+    border: 2px solid none;
+    border-radius: 0.75rem;
+}
+
